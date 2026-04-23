@@ -1,0 +1,176 @@
+{
+  "updatedAt": "2026-04-23T00:00:00-03:00",
+  "agents": [
+    {
+      "id": "mim",
+      "name": "MIM (Coordinator)",
+      "description": "Coordenador principal — orchestrating all subagents and operations",
+      "status": "online",
+      "currentTask": "Awaiting task assignment",
+      "updatedAt": "2026-04-23T00:00:00-03:00"
+    },
+    {
+      "id": "yt-creator",
+      "name": "YT-Creator",
+      "description": "Scriptwriting, voiceover, video production for faceless channel",
+      "status": "idle",
+      "currentTask": "Aguardando definição de nicho e nome do canal",
+      "updatedAt": "2026-04-23T00:00:00-03:00"
+    },
+    {
+      "id": "researcher",
+      "name": "Researcher",
+      "description": "Market research, niche analysis, competitor intelligence",
+      "status": "idle",
+      "currentTask": "Aguardando ativação",
+      "updatedAt": "2026-04-23T00:00:00-03:00"
+    },
+    {
+      "id": "data-collector",
+      "name": "Data Collector",
+      "description": "Collects surf conditions, costs, metrics every 15 minutes",
+      "status": "idle",
+      "currentTask": "Aguardando cron job trigger",
+      "updatedAt": "2026-04-23T00:00:00-03:00"
+    }
+  ],
+  "cronJobs": [
+    {
+      "id": "morning-briefing",
+      "name": "Morning Briefing",
+      "schedule": "07:50 daily",
+      "lastRun": "2026-04-22T07:50:00-03:00",
+      "status": "ok",
+      "result": "Delivered: ação YouTube + forecast surf"
+    },
+    {
+      "id": "data-update",
+      "name": "Data Collector",
+      "schedule": "every 15 min",
+      "lastRun": "2026-04-23T00:00:00-03:00",
+      "status": "ok",
+      "result": "state.json updated"
+    },
+    {
+      "id": "nightly-review",
+      "name": "Nightly Review",
+      "schedule": "21:00 daily",
+      "lastRun": "2026-04-22T21:00:00-03:00",
+      "status": "ok",
+      "result": "Review + motivation delivered"
+    },
+    {
+      "id": "deploy-site",
+      "name": "Deploy to Vercel",
+      "schedule": "every 30 min",
+      "lastRun": "2026-04-23T00:00:00-03:00",
+      "status": "ok",
+      "result": "Static site refreshed"
+    }
+  ],
+  "surf": {
+    "sessions": [
+      {
+        "date": "2026-04-21",
+        "time": "12:00",
+        "location": "Wyndham Hotel Posto 4",
+        "duration": "60 min",
+        "notes": "Treino com Samuel — focado em paddle power e rasgadas. Boa resposta física.",
+        "type": "training",
+        "intensity": "high",
+        "boardUsed": "Funboard"
+      },
+      {
+        "date": "2026-04-18",
+        "time": "12:00",
+        "location": "Wyndham Hotel Posto 4",
+        "duration": "55 min",
+        "notes": "Treino de resistência. 4 sessões no total com Samuel — já sinto diferença na remada.",
+        "type": "training",
+        "intensity": "medium",
+        "boardUsed": "Funboard"
+      }
+    ],
+    "nextSession": "2026-04-25 12:00",
+    "goals": [
+      "Perder peso",
+      "Fortalecer para performance no mar",
+      "Melhorar técnica de rasgada",
+      "Preparação para prancha menor (shortboard)"
+    ],
+    "samuelNotes": "Progresso consistente. 4 sessões completadas. Felipe responde bem ao estímulo."
+  },
+  "madalena": [
+    {
+      "date": "2026-04-22",
+      "time": "10:05",
+      "type": "ida",
+      "transport": "Carro",
+      "notes": "Levada no horário,madrugada foi bem"
+    },
+    {
+      "date": "2026-04-22",
+      "time": "17:30",
+      "type": "volta",
+      "transport": "Carro",
+      "notes": "Buscada na escola"
+    },
+    {
+      "date": "2026-04-23",
+      "time": "10:02",
+      "type": "ida",
+      "transport": "Carro",
+      "notes": "No horário"
+    }
+  ],
+  "money": {
+    "openrouterCostToday": 0.0,
+    "openrouterCostMonth": 2.47,
+    "openrouterLimit": 40.0,
+    "youtubeSubs": 0,
+    "youtubeViews": 0,
+    "youtubeRevenue": 0,
+    "templatesSold": 0,
+    "templatesRevenue": 0
+  },
+  "youtube": {
+    "currentAction": "Aguardando definição",
+    "niche": "Pendente — 3 opções a definir",
+    "channelName": "A definir",
+    "pendingTasks": [
+      "Definir nicho do canal",
+      "Escolher nome do canal",
+      "Criar conta YouTube",
+      "Configurar branding",
+      "Produzir primeiro short"
+    ],
+    "nextAction": "Definir nome do canal (3 opções → MIM apresenta)"
+  },
+  "upcomingEvents": [
+    {
+      "date": "2026-04-25",
+      "title": "Treino Surf Samuel",
+      "type": "surf"
+    },
+    {
+      "date": "2026-04-26",
+      "title": "Treino Surf Samuel",
+      "type": "surf"
+    },
+    {
+      "date": "2026-05-26",
+      "title": "Aniversário Madalena — 4 anos",
+      "type": "family"
+    },
+    {
+      "date": "2026-06-01",
+      "title": "Viagem Guarapuava (família conhecer Madalena)",
+      "type": "family"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Natal",
+      "type": "family"
+    }
+  ]
+}
